@@ -1,0 +1,28 @@
+name: aptoide_iap_android
+description: >-
+  Flutter plugin for the Aptoide Android Billing SDK. Supports in-app
+  purchases, subscriptions, and free trials via the Aptoide Connect platform.
+version: 0.1.0
+homepage: https://docs.connect.aptoide.com/docs/android-billing-sdk
+repository: https://github.com/Aptoide/aptoide-iap-android-flutter
+issue_tracker: https://github.com/Aptoide/aptoide-iap-android-flutter/issues
+
+environment:
+  sdk: ^3.11.1
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.aptoide.iap.android
+        pluginClass: AptoideIapAndroidPlugin
